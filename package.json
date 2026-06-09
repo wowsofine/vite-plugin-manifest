@@ -3,6 +3,13 @@
   "version": "0.0.1",
   "description": "A Vite Plugin for generating Asset Manifests",
   "homepage": "https://github.com/xiefucai/vite-plugin-manifest.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiefucai/vite-plugin-manifest.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xiefucai/vite-plugin-manifest/issues"
+  },
   "main": "dist/index.js",
   "scripts": {
     "dev": "pnpm run build --watch --ignore-watch examples",
